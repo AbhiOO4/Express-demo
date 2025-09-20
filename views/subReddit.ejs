@@ -1,0 +1,35 @@
+<%- include('partials/heading.ejs'); %>
+
+    <div class="container">
+        <h1>Welcome to the <%= name %> subreddit</h1>
+        <p>
+            <%= description%>
+        </p>
+        <p><b>Subscribers : </b>
+            <%= subscribers%>
+        </p>
+        <hr>
+        <div class="row">
+            <% for (let post of posts) {%>
+                <div class="col-12 col-md-6 my-5">
+                    <div>
+                        <div>
+                            <p>Post by <b><%= post.author %></b>
+                            </p>
+                        </div>
+                        <div class="py-2 pb-4 title">
+                            <%= post.title %>
+                        </div>
+                    </div>
+                    <div>
+                        <% if (post.img) %>
+                            <% { %>
+                                <img class="w-50 img-fluid" src="<%= post.img  %>" alt="">
+                                <% } %>
+                    </div>
+                </div>
+            <%} %>
+        </div>
+    </div>
+</body>
+</html>

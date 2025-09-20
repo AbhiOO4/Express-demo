@@ -1,0 +1,45 @@
+{
+    "Soccer": {
+        "name": "Soccer",
+        "subscribers": 800000,
+        "description": "The football subreddit. News, results and discussions",
+        "posts": [
+            {
+                "title": "Marten de roon to make pizza for more than 1000 person",
+                "author": "joeextreme",
+                "img": "https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            },
+            {
+                "title": "Stephan Lichtsteiner has retired from professional football",
+                "author": "odd person",
+                "img": "https://images.unsplash.com/photo-1518091043644-c1d4457512c6?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            },
+            {
+                "title": "Official: Dani parejo signs for villareal",
+                "author": "joeextreme"
+            }
+        ]
+    },
+    "Cats": {
+        "name": "Cats",
+        "subscribers": 600000,
+        "description": "A subreddit for cats and thier funny stuff",
+        "posts": [
+            {
+                "title": "Cats are secretly intelligent but they dont want to pay tax",
+                "author": "babuextreme",
+                "img": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            },
+            {
+                "title": "dogs are better than cats",
+                "author": "Biju mwon",
+                "img": "https://plus.unsplash.com/premium_photo-1668114375111-e90b5e975df6?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            },
+            {
+                "title": "Cats are funny animals",
+                "author": "Shitzu",
+                 "img": "https://images.unsplash.com/photo-1516280030429-27679b3dc9cf?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            }
+        ]
+    }
+}
